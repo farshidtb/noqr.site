@@ -1,2 +1,2 @@
-# noqr.site
-Minimal landing page for noQR.app
+# noQR.app
+Minimal landing page for the noQR MVP.
